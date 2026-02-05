@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#4b3322"/>
+      <stop offset="1" stop-color="#6e4a2e"/>
+    </linearGradient>
+    <linearGradient id="tool" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2c2c2c"/>
+      <stop offset="1" stop-color="#555"/>
+    </linearGradient>
+    <radialGradient id="v" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect x="160" y="640" width="1600" height="260" fill="url(#wood)"/>
+  <rect x="220" y="560" width="900" height="90" fill="#5a3c25"/>
+  <rect x="1180" y="260" width="520" height="300" rx="40" fill="url(#tool)"/>
+  <rect x="1320" y="520" width="300" height="160" rx="20" fill="#b01c35"/>
+  <rect x="1270" y="340" width="250" height="90" rx="14" fill="#f0b12f"/>
+  <rect x="980" y="420" width="220" height="50" fill="#d49a38"/>
+  <polygon points="1200,420 1260,445 1200,470" fill="#d49a38"/>
+  <ellipse cx="980" cy="540" rx="120" ry="90" fill="#8b8b8b"/>
+  <rect width="1920" height="1080" fill="url(#v)"/>
+</svg>

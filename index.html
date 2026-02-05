@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GRK Project Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-texture"></div>
+    <header class="topbar">
+      <div class="logo">
+        <span class="logo-mark">GRK</span>
+        <span class="logo-sub">Fasteners</span>
+      </div>
+      <nav class="nav">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#how" class="nav-link">How It Works</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#support" class="nav-link">Support</a>
+        <a href="#buy" class="nav-link">Where to Buy</a>
+      </nav>
+      <button class="icon-button" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 21l-4.35-4.35m1.85-5.4a7.25 7.25 0 11-14.5 0 7.25 7.25 0 0114.5 0z" />
+        </svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="hero-tag">Project Builder</p>
+          <h1 id="hero-title">
+            Greatness at<br />
+            every <span>project</span>
+          </h1>
+          <div class="hero-rule"></div>
+          <p class="hero-sub">
+            Step-by-step guidance, code awareness, and product recommendations to
+            help you build with confidence.
+          </p>
+          <button class="cta" data-scroll="projects">Select Your Project</button>
+        </div>
+      </section>
+
+      <section class="featured" aria-labelledby="featured-title">
+        <div class="section-header">
+          <h2 id="featured-title">Featured Projects</h2>
+          <p>Start with our most popular build guides.</p>
+        </div>
+        <div class="card-grid">
+          <article class="project-card" data-project="deck">
+            <div class="card-media deck"></div>
+            <div class="card-banner">Decking Project</div>
+            <div class="card-body">
+              <p>
+                Get step-by-step guidance for building a deck with GRK fasteners.
+              </p>
+              <button class="card-cta">Start Decking Project</button>
+            </div>
+          </article>
+          <article class="project-card" data-project="framing">
+            <div class="card-media framing"></div>
+            <div class="card-banner">Framing Project</div>
+            <div class="card-body">
+              <p>
+                Learn load-bearing framing best practices with the right GRK
+                fasteners.
+              </p>
+              <button class="card-cta">Start Framing Project</button>
+            </div>
+          </article>
+          <article class="project-card" data-project="pergola">
+            <div class="card-media pergola"></div>
+            <div class="card-banner">Pergola Project</div>
+            <div class="card-body">
+              <p>
+                Build outdoor structures with secure post bases and beam
+                connections.
+              </p>
+              <button class="card-cta">Start Pergola Project</button>
+            </div>
+          </article>
+          <article class="project-card" data-project="railings">
+            <div class="card-media railings"></div>
+            <div class="card-banner">Railings Project</div>
+            <div class="card-body">
+              <p>
+                Install guardrails and stair connections with code-aware
+                fastening guidance.
+              </p>
+              <button class="card-cta">Start Railings Project</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="project-picker" aria-labelledby="projects-title">
+        <div class="section-header">
+          <h2 id="projects-title">All Projects</h2>
+          <p>Choose any build guide to see steps, tools, and code insights.</p>
+        </div>
+        <div class="pill-grid" id="project-list"></div>
+      </section>
+
+      <section id="project-detail" class="project-detail" aria-live="polite">
+        <div class="detail-header">
+          <div>
+            <p class="eyebrow">Project Overview</p>
+            <h2 id="detail-title">Select a project to begin</h2>
+          </div>
+          <div class="detail-tags" id="detail-tags"></div>
+        </div>
+
+        <div class="detail-grid" id="detail-overview"></div>
+
+        <div class="stepper">
+          <div class="step-header">
+            <div>
+              <p class="eyebrow">Build Steps</p>
+              <h3 id="step-title">Step title</h3>
+            </div>
+            <div class="progress" id="step-progress">Step 0 of 0</div>
+          </div>
+
+          <div class="step-content">
+            <div class="step-media" id="step-media"></div>
+            <div class="step-info">
+              <p id="step-text"></p>
+
+              <div class="product-callout" id="product-callout"></div>
+
+              <div class="code-callout" id="code-callout"></div>
+            </div>
+          </div>
+
+          <div class="step-controls">
+            <button id="prev-step" class="ghost">Back</button>
+            <button id="next-step" class="cta">Next</button>
+          </div>
+        </div>
+
+        <div class="code-section" id="code-section"></div>
+        <div class="disclaimer" id="disclaimer"></div>
+      </section>
+
+      <section id="how" class="simple-section">
+        <div class="section-header">
+          <h2>How It Works</h2>
+          <p>
+            Pick a project, follow the steps, and review code considerations
+            right when they matter.
+          </p>
+        </div>
+        <div class="how-grid">
+          <div>
+            <h3>1. Select</h3>
+            <p>Choose a project type and review the overview.</p>
+          </div>
+          <div>
+            <h3>2. Build</h3>
+            <p>Navigate the steps with visuals and GRK product guidance.</p>
+          </div>
+          <div>
+            <h3>3. Verify</h3>
+            <p>Review code insights and plan for inspections.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="simple-section">
+        <div class="section-header">
+          <h2>Products</h2>
+          <p>
+            GRK fasteners are highlighted where they provide strength, corrosion
+            protection, and faster installs.
+          </p>
+        </div>
+        <div class="product-strip">
+          <div>Structural Screws</div>
+          <div>LedgerLOK</div>
+          <div>R4 Multi-Purpose</div>
+          <div>RSS Rugged Structural</div>
+          <div>Cabinet & Trim</div>
+        </div>
+      </section>
+
+      <section id="support" class="simple-section">
+        <div class="section-header">
+          <h2>Support</h2>
+          <p>Need help? Reach our support team or download the GRK catalog.</p>
+        </div>
+      </section>
+
+      <section id="buy" class="simple-section">
+        <div class="section-header">
+          <h2>Where to Buy</h2>
+          <p>Find GRK products at leading retailers and lumberyards.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="#support">Contact Us</a>
+        <a href="#support">Support</a>
+        <a href="#products">GRK Catalog</a>
+      </div>
+      <p>(c) 2024 GRK Fasteners. All Rights Reserved.</p>
+      <p class="footer-disclaimer">
+        This tool provides general guidance only. Building codes vary by
+        jurisdiction. Always verify requirements with your local Authority
+        Having Jurisdiction (AHJ). GRK Fasteners products must be installed in
+        accordance with published instructions and applicable evaluation
+        reports.
+      </p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
